@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team NEXUS| Where mind meets.</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #38bdf8;
+      --bg: #020617;
+      --card: #0f172a;
+      --text: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #020617, #000);
+      color: var(--text);
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 1.2rem;
+      background: linear-gradient(135deg, #020617, #020617 60%, #1e293b);
+    }
+
+    .logo-placeholder {
+      width: 140px;
+      height: 140px;
+    }
+
+    .logo-placeholder img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 50%;
+      filter: none;
+    }
+
+    header h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      letter-spacing: 0.3rem;
+      text-shadow: 0 0 20px rgba(56,189,248,0.4);
+    }
+
+    header p {
+      font-size: 1.3rem;
+      opacity: 0.85;
+    }
+
+    section {
+      padding: 4rem 10%;
+    }
+
+    h2 {
+      color: var(--primary);
+      margin-bottom: 1.5rem;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 1.5rem;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(56,189,248,0.25);
+    }
+
+    .card h3 {
+      margin-bottom: 0.3rem;
+    }
+
+    .card p {
+      opacity: 0.85;
+    }
+
+    .role-details {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.4s ease, opacity 0.3s ease;
+      margin-top: 0.8rem;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .card.active .role-details {
+      max-height: 200px;
+      opacity: 1;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #020617;
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 3rem 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo-placeholder">
+    <img src="some2.png" alt="Team NEXUS Logo">
+  </div>
+  <h1>TEAM NEXUS</h1>
+  <p>Where mind meets.</p>
+</header>
+
+<section>
+  <h2>About Us</h2>
+  <p>
+    <strong>NEXUS</strong> is a collaborative team driven by curiosity, creativity, and a shared passion for building meaningful digital solutions. We believe in the power of connection—between ideas, people, and technology—to turn simple concepts into impactful outcomes.
+  </p>
+</section>
+
+<section>
+  <h2>Team Members</h2>
+
+  <div class="team-grid">
+
+    <div class="card" onclick="toggleCard(this)">
+      <h3>Nandana P Nair <span style="color:#38bdf8">(Captain)</span></h3>
+      
+      <div class="role-details">
+        Leads the team, coordinates all activities, and ensures discipline and progress.
+      </div>
+    </div>
+
+    <div class="card" onclick="toggleCard(this)">
+      <h3>Vivek joby <span style="color:#38bdf8">(Vice Captain)</span></h3>
+     
+      <div class="role-details">
+        Supports leadership, tracks tasks, and manages internal coordination.
+      </div>
+    </div>
+
+    <div class="card" onclick="toggleCard(this)">
+      <h3>Mazin A V</h3>
+      
+      <div class="role-details">
+        Website designer handling UI, dashboards, and team web tools.
+      </div>
+    </div>
+
+    <div class="card" onclick="toggleCard(this)">
+      <h3>Jazim Ahmmed</h3>
+     
+      <div class="role-details">
+        Finance coordinator managing funds and expenses transparently.
+      </div>
+    </div>
+
+    <div class="card" onclick="toggleCard(this)">
+      <h3>Irshad Mohammed</h3>
+      
+      <div class="role-details">
+        Research lead analyzing companies, roles, and placement trends.
+      </div>
+    </div>
+
+    <div class="card" onclick="toggleCard(this)">
+      <h3>Mohammed Noufal K N</h3>
+     
+      <div class="role-details">
+        Designer responsible for visuals, layouts, and creative elements.
+      </div>
+    </div>
+
+    <div class="card" onclick="toggleCard(this)">
+      <h3>Vasudev</h3>
+      
+      <div class="role-details">
+        Presentation lead managing slides, structure, and delivery quality.
+      </div>
+    </div>
+    <div class="card" onclick="toggleCard(this)">
+      <h3>Navneed</h3>
+      
+      <div class="role-details">
+        Presentation lead managing slides, structure, and delivery quality.
+      </div>
+    </div>
+    <div class="card" onclick="toggleCard(this)">
+      <h3>Nived</h3>
+      
+      <div class="role-details">
+        Outreach & Growth (Optional)
+        Marketing & Outreach Lead Promotes the team or productPartnership & 
+        Collaboration Lead Connects with other teams or organizations
+      </div>
+    </div>
+    
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Team NEXUS | Built for Placement Drive
+</footer>
+
+<script>
+  function toggleCard(card) {
+    card.classList.toggle("active");
+  }
+</script>
+
+</body>
+</html>
